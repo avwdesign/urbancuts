@@ -688,3 +688,10 @@ body::after { content: ""; position: fixed; inset: 0; z-index: 900; pointer-even
 .card.service::before, .card.service::after { display: none !important; }
 .card.service .tag { position: static; display: inline-block; width: fit-content; align-self: flex-start; margin-bottom: .6rem; }
 @media (min-width: 900px) { .card.service + .card.service { border-left: 1px solid rgba(255,255,255,.12) !important; } }
+
+/* SIDHUVUD (eget för Urban Cuts): menyn i mitten mellan guldlinjer, som en skylt */
+@media (min-width: 1081px) {
+  .site-header { border-top: 1px solid rgba(201, 169, 110, .45); border-bottom: 1px solid rgba(201, 169, 110, .45); box-shadow: 0 3px 0 -2px rgba(201, 169, 110, .25); }
+  .nav nav { margin-left: auto; margin-right: auto; }
+  .logo { font-size: 1.5rem; }
+}
