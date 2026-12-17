@@ -641,3 +641,18 @@ section { padding: 4.5rem 0; }
   .map-card { margin-top: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .pole-tube::before, .pole-stripe::before { animation: none; } }
+
+/* ---------- Snabb info: skylten i fönstret (2026-12-17) ---------- */
+.visit { background: var(--surface); }
+.visit-grid { display: grid; gap: 2.2rem 4rem; align-items: center; }
+.visit-text h2 { margin-bottom: 1rem; }
+.visit-text p { color: var(--muted); max-width: 34rem; }
+.visit-text p + p { margin-top: .8rem; }
+.sign { border: 1px solid var(--gold); outline: 1px solid var(--gold); outline-offset: 5px; margin: 6px; padding: 1.6rem 1.6rem 1.3rem; text-align: center; background: var(--deep); max-width: 24rem; justify-self: center; width: calc(100% - 12px); }
+.sign-top { font: italic 500 1.9rem/1.1 var(--font-head); color: var(--gold); }
+.sign dl { margin: 1.1rem 0; border-top: 1px solid var(--line); }
+.sign dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+.sign dt { color: var(--muted); }
+.sign dd { margin: 0; font-variant-numeric: tabular-nums; color: var(--text); }
+.sign-bottom { font-size: .9rem; color: var(--muted); }
+@media (min-width: 860px) { .visit-grid { grid-template-columns: 1.3fr 1fr; } }
