@@ -18,8 +18,8 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#17130f">
   <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=8">
-  <script src="script.js?v=8" defer></script>
+  <link rel="stylesheet" href="style.css?v=11">
+  <script src="script.js?v=11" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -78,7 +78,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="kicker">Barbershop · Södermalm</p>
+          <div class="hero-kicker">
+            <p class="kicker">Barbershop · Södermalm</p>
+            <span class="barber-pole-frame barber-pole-frame--mini" role="img" aria-label="Animated barber pole">
+              <span class="barber-pole barber-pole--mini" aria-hidden="true"><span class="pole-ball"></span><span class="pole-cap"></span><span class="pole-tube"></span><span class="pole-cap"></span><span class="pole-ball bottom"></span></span>
+            </span>
+          </div>
           <h1 id="hero-title">A considered cut.<br><em>Time taken properly.</em></h1>
           <p class="hero-lead">Classic and modern cuts, shaped for how you wear your hair—not how a trend looks on someone else.</p>
           <div class="hero-actions">
@@ -87,15 +92,11 @@
           </div>
         </div>
         <figure class="hero-portrait">
-          <div class="barber-pole-frame" role="img" aria-label="Animated traditional barber pole">
-            <div class="barber-pole" aria-hidden="true">
-              <span class="pole-ball"></span>
-              <span class="pole-cap"></span>
-              <span class="pole-tube"></span>
-              <span class="pole-cap"></span>
-              <span class="pole-ball bottom"></span>
-            </div>
-          </div>
+          <picture>
+            <source media="(max-width: 600px)" srcset="images/barber-cutting-portrait.jpg">
+            <img class="hero-photo" src="images/barber-cutting-wide.jpg" width="960" height="534" alt="A barber shaping a haircut with comb and clippers" fetchpriority="high">
+          </picture>
+          <figcaption class="photo-credit">Illustrative photo · <a href="https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></figcaption>
         </figure>
       </div>
       <div class="container hero-details" aria-label="Opening hours and location">
