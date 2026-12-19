@@ -3,42 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Barberare på Södermalm, Stockholm | Urban Cuts</title>
-  <meta name="description" content="Klippning från 350 kr, skäggtrim och rakning med varm handduk på Götgatan i Stockholm. Boka online eller kom in när en stol är ledig. Öppet sex dagar i veckan.">
-  <!-- Demosajt: håll påhittade företag borta från Google -->
+  <title>Urban Cuts | Barberare i Stockholm</title>
+  <meta name="description" content="Klassiska klippningar, skäggtrim och traditionell rakning på Södermalm. En lugn barberarsalong på Götgatan 24 i Stockholm.">
   <meta name="robots" content="noindex">
-
-  <!-- Samma sida på två språk -->
   <link rel="canonical" href="https://avwdesign.github.io/urbancuts/sv/">
   <link rel="alternate" hreflang="en" href="https://avwdesign.github.io/urbancuts/">
   <link rel="alternate" hreflang="sv" href="https://avwdesign.github.io/urbancuts/sv/">
   <link rel="alternate" hreflang="x-default" href="https://avwdesign.github.io/urbancuts/">
-
-  <!-- Open Graph: hur sidan ser ut när den delas -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Urban Cuts | Barberare på Södermalm, Stockholm">
-  <meta property="og:description" content="Klippning, skäggtrim och rakning med varm handduk. Boka online eller kom förbi.">
+  <meta property="og:title" content="Urban Cuts | Barberare i Stockholm">
+  <meta property="og:description" content="Klassiska klippningar, skäggvård och traditionell rakning på Södermalm.">
   <meta property="og:url" content="https://avwdesign.github.io/urbancuts/sv/">
   <meta property="og:image" content="https://avwdesign.github.io/urbancuts/images/og.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:locale" content="sv_SE">
-  <meta property="og:locale:alternate" content="en_GB">
-
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#161616">
-
-  <!-- Typsnitten ligger i /fonts (inga anrop till Google Fonts) -->
+  <meta name="theme-color" content="#17130f">
   <link rel="preload" href="../fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css?v=2">
-  <script src="../script.js?v=2" defer></script>
-
+  <link rel="stylesheet" href="../style.css?v=8">
+  <script src="../script.js?v=8" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BarberShop",
     "name": "Urban Cuts",
-    "description": "Kvartersbarberare på Södermalm i Stockholm: klippning, skäggtrim och rakning med varm handduk. Drop-in välkommet.",
+    "description": "Kvartersbarberare på Södermalm i Stockholm med klippning, skäggtrim och traditionell rakning.",
     "url": "https://avwdesign.github.io/urbancuts/sv/",
     "image": "https://avwdesign.github.io/urbancuts/images/og.jpg",
     "telephone": "+46701740650",
@@ -61,173 +48,160 @@
   </script>
 </head>
 <body>
-
   <a class="skip-link" href="#main">Hoppa till innehållet</a>
-  <p class="demo-bar">Demo: påhittat företag med exempelpriser. <a href="https://avwdesign.github.io/sv/">Byggd av AvW Design</a></p>
+  <p class="demo-bar">Konceptprojekt: påhittad barberarsalong med exempelpriser. <a href="https://avwdesign.github.io/sv/">AvW Design</a></p>
 
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="logo" aria-label="Urban Cuts, till toppen"><span class="logo-mark" aria-hidden="true"></span>Urban Cuts</a>
+      <a class="brand" href="#top" aria-label="Urban Cuts, till toppen">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-pole-cap"></span><span class="brand-pole-tube"></span><span class="brand-pole-cap"></span></span>
+        <span>Urban Cuts</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Öppna menyn">
+        <span></span><span></span>
+      </button>
       <nav aria-label="Huvudmeny">
         <ul id="menu">
-          <li><a href="#services">Priser</a></li>
-          <li><a href="#gallery">Salongen</a></li>
+          <li><a href="#services">Tjänster</a></li>
+          <li><a href="#about">Om oss</a></li>
+          <li><a href="#work">Arbeten</a></li>
           <li><a href="#contact">Hitta hit</a></li>
-          <li class="menu-cta"><a href="#contact" class="button small">Boka tid</a></li>
+          <li><a class="nav-book" href="#contact">Boka tid</a></li>
         </ul>
       </nav>
-      <div class="nav-tools">
-        <a class="lang" href="../" hreflang="en" lang="en" aria-label="English version">EN</a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Öppna menyn">
-          <span class="nav-toggle-bar" aria-hidden="true"></span>
-        </button>
-      </div>
+      <a class="lang" href="../" hreflang="en" lang="en">EN</a>
     </div>
   </header>
 
   <main id="main">
-    <span id="top"></span>
-
-    <section class="hero">
+    <div id="top"></div>
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
-        <div class="hero-text">
-          <h1>Barberare på Södermalm.<br><em>Klippning från 350&nbsp;kr.</em></h1>
-          <p class="hero-lead">Klippning, skägg och rakning med varm handduk på Götgatan 24. Boka online eller kom in utan tid när en stol är ledig.</p>
+        <div class="hero-copy">
+          <p class="kicker">Barberarsalong · Södermalm</p>
+          <h1 id="hero-title">En genomtänkt klippning.<br><em>Taget på rätt sätt.</em></h1>
+          <p class="hero-lead">Klassiska och moderna klippningar, anpassade efter hur du faktiskt bär håret—inte efter en trend på någon annan.</p>
           <div class="hero-actions">
-            <a href="#contact" class="button">Boka tid</a>
-            <a href="#services" class="button ghost">Se priser</a>
+            <a class="button primary" href="#contact">Boka tid</a>
+            <a class="button text" href="#services">Se tjänster</a>
           </div>
-          <p class="hero-badge"><span id="today-label">Mån–fre</span> <strong id="today-hours">9:00–18:00</strong> <span class="hb-addr">· Götgatan 24, nära T-Medborgarplatsen</span></p>
         </div>
-        <div class="hero-media">
-          <div class="pole-frame" role="img" aria-label="Illustration av en röd, vit och blå barberarstolpe i guldram">
-            <div class="pole" aria-hidden="true"><span class="pole-ball"></span><span class="pole-cap"></span><span class="pole-tube"></span><span class="pole-cap"></span></div>
+        <figure class="hero-portrait">
+          <div class="barber-pole-frame" role="img" aria-label="Animerad traditionell barberarstolpe">
+            <div class="barber-pole" aria-hidden="true">
+              <span class="pole-ball"></span>
+              <span class="pole-cap"></span>
+              <span class="pole-tube"></span>
+              <span class="pole-cap"></span>
+              <span class="pole-ball bottom"></span>
+            </div>
           </div>
+        </figure>
+      </div>
+      <div class="container hero-details" aria-label="Öppettider och adress">
+        <div><span>Drop-in</span><strong>Välkommen</strong></div>
+        <div><span>Mån–fre</span><strong>09:00–18:00</strong></div>
+        <div><span>Lördag</span><strong>10:00–16:00</strong></div>
+      </div>
+    </section>
+
+    <section id="services" class="services section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="kicker">Våra tjänster</p>
+          <h2>Vad kan vi hjälpa dig med?</h2>
+          <p>Välj en tjänst och berätta sedan vilken dag som passar. Inga överraskande avgifter.</p>
+        </header>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Klassisk klippning</h3>
+            <p>Samtal, klippning med sax eller maskin, styling och ren avslutning.</p>
+            <div class="service-meta"><span>45 min</span><strong>350 kr</strong></div>
+            <a href="#contact" class="text-link" data-service="Klassisk klippning">Boka tjänst <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Klippning &amp; skägg</h3>
+            <p>En komplett klippning och skäggtrim, balanserade som ett helhetsintryck.</p>
+            <div class="service-meta"><span>75 min</span><strong>550 kr</strong></div>
+            <a href="#contact" class="text-link" data-service="Klippning & skägg">Boka tjänst <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Skäggtrim</h3>
+            <p>Formning och kantning med försiktig trimning och varm handduk.</p>
+            <div class="service-meta"><span>30 min</span><strong>250 kr</strong></div>
+            <a href="#contact" class="text-link" data-service="Skäggtrim">Boka tjänst <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Rakning med varm handduk</h3>
+            <p>Traditionell rakning med rakkniv, varma handdukar och vårdande avslutning.</p>
+            <div class="service-meta"><span>40 min</span><strong>450 kr</strong></div>
+            <a href="#contact" class="text-link" data-service="Rakning med varm handduk">Boka tjänst <span aria-hidden="true">→</span></a>
+          </article>
         </div>
       </div>
     </section>
-    <div class="pole-stripe" aria-hidden="true"></div>
 
-    <section class="visit" aria-labelledby="visit-h">
-      <div class="container visit-grid">
-        <div class="visit-text">
-          <h2 id="visit-h">Så är ett besök hos oss</h2>
-          <p>Varje besök börjar med ett kort samtal. Barberaren frågar hur du brukar ha håret och föreslår en klippning som passar dig.</p>
-          <p>Varm handduk och stylingtips ingår alltid. Priset du ser är priset du betalar. Betala med kort eller Swish, vi tar inte kontanter.</p>
+    <section id="about" class="about section">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="../images/gallery-5.svg" width="600" height="600" alt="Illustration av en traditionell barberarstolpe" loading="lazy">
         </div>
-        <div class="sign" role="group" aria-label="Öppettider">
-          <p class="sign-top">Drop-in välkommen</p>
-          <dl>
-            <div><dt>Mån–fre</dt><dd>9:00–18:00</dd></div>
-            <div><dt>Lördag</dt><dd>10:00–16:00</dd></div>
-            <div><dt>Söndag</dt><dd>Stängt</dd></div>
+        <div class="about-copy">
+          <p class="kicker">Salongen</p>
+          <h2>Gammaldags hantverk, utan stress.</h2>
+          <p>Urban Cuts är en kvartersbarberare byggd kring samtal, praktiska råd och noggrant arbete. Vi förklarar alternativen först och anpassar klippningen efter ditt hår och din vardag.</p>
+          <p>Kom förbi när en stol är ledig, eller skicka en bokningsförfrågan för önskad dag och tid.</p>
+          <dl class="facts">
+            <div><dt>Adress</dt><dd>Götgatan 24, Stockholm</dd></div>
+            <div><dt>Betalning</dt><dd>Kort och Swish</dd></div>
+            <div><dt>Nära</dt><dd>Medborgarplatsen</dd></div>
           </dl>
-          <p class="sign-bottom">Götgatan 24 · T-Medborgarplatsen</p>
         </div>
       </div>
     </section>
 
-    <section id="services">
+    <section id="work" class="work section">
       <div class="container">
-        <header class="section-head">
-          <h2>Priser</h2>
-          <p class="lead">Tryck på Boka så är tjänsten redan vald i formuläret.</p>
+        <header class="section-heading heading-row">
+          <div>
+            <p class="kicker">Utvalda exempel</p>
+            <h2>Ren linje i varje klippning.</h2>
+          </div>
+          <p>Illustrativa konceptbilder för denna demo. Vi gör inget påstående om verkliga kundarbeten.</p>
         </header>
-        <div class="price-list">
-          <ul>
-          <li><span class="pl-name">Klassisk klippning <small>Sax och maskin, styling</small></span><span class="pl-time">45 min</span><span class="pl-price">350 kr</span><a href="#contact" class="text-link" data-service="Klassisk klippning">Boka<span class="visually-hidden"> Klassisk klippning</span></a></li>
-          <li><span class="pl-name">Klippning + skägg <small>Klippning och skäggtrim i ett besök</small></span><span class="pl-time">75 min</span><span class="pl-price">550 kr</span><a href="#contact" class="text-link" data-service="Klippning + skägg">Boka<span class="visually-hidden"> Klippning + skägg</span></a></li>
-          <li><span class="pl-name">Skäggtrim <small>Formas och kantas med rakkniv</small></span><span class="pl-time">30 min</span><span class="pl-price">250 kr</span><a href="#contact" class="text-link" data-service="Skäggtrim">Boka<span class="visually-hidden"> Skäggtrim</span></a></li>
-          <li><span class="pl-name">Rakning med varm handduk <small>Rakkniv, två varma handdukar</small></span><span class="pl-time">40 min</span><span class="pl-price">450 kr</span><a href="#contact" class="text-link" data-service="Rakning med varm handduk">Boka<span class="visually-hidden"> Rakning med varm handduk</span></a></li>
-          <li><span class="pl-name">Snaggning <small>En längd överallt, ren nacke</small></span><span class="pl-time">20 min</span><span class="pl-price">250 kr</span><a href="#contact" class="text-link" data-service="Snaggning">Boka<span class="visually-hidden"> Snaggning</span></a></li>
-          <li><span class="pl-name">Barnklippning <small>Under 12 år</small></span><span class="pl-time">30 min</span><span class="pl-price">250 kr</span><a href="#contact" class="text-link" data-service="Barnklippning">Boka<span class="visually-hidden"> Barnklippning</span></a></li>
-          <li><span class="pl-name">Konturer <small>Kanter och nacke mellan klippningarna</small></span><span class="pl-time">15 min</span><span class="pl-price">150 kr</span><a href="#contact" class="text-link" data-service="Konturer">Boka<span class="visually-hidden"> Konturer</span></a></li>
-          </ul>
+        <div class="work-grid">
+          <article class="work-item"><img src="../images/gallery-2.svg" width="600" height="600" alt="Illustrativt rakknivsarbete" loading="lazy"><h3>Rena linjer</h3><p>Skäggform och rakknivsdetalj</p></article>
+          <article class="work-item"><img src="../images/gallery-3.svg" width="600" height="600" alt="Illustrativ klassisk klippning" loading="lazy"><h3>Klassisk form</h3><p>Saxarbete och naturlig struktur</p></article>
+          <article class="work-item"><img src="../images/gallery-4.svg" width="600" height="600" alt="Illustrativ rakning med varm handduk" loading="lazy"><h3>Traditionell rakning</h3><p>Varma handdukar och ren avslutning</p></article>
+          <article class="work-item"><img src="../images/gallery-6.svg" width="600" height="600" alt="Illustrativ barberarstol" loading="lazy"><h3>Lugn service</h3><p>Dags för samtal och styling</p></article>
         </div>
       </div>
     </section>
 
-    <section id="gallery" class="alt">
-      <div class="container">
-        <header class="section-head">
-          <h2>Salongen</h2>
-          <p class="lead">Urban Cuts öppnade 2018. Tre barberare, utbildade i klassisk klippning, och en lugn salong där ingen klippning stressas. Tryck på en bild för att se den större.</p>
-        </header>
-        <div class="gallery">
-          <button class="gallery-item" type="button"><img src="../images/gallery-1.svg" width="600" height="600" alt="Sax" loading="lazy"></button>
-          <button class="gallery-item" type="button"><img src="../images/gallery-2.svg" width="600" height="600" alt="Rakkniv" loading="lazy"></button>
-          <button class="gallery-item" type="button"><img src="../images/gallery-3.svg" width="600" height="600" alt="Kam" loading="lazy"></button>
-          <button class="gallery-item" type="button"><img src="../images/gallery-4.svg" width="600" height="600" alt="Rakborste" loading="lazy"></button>
-          <button class="gallery-item" type="button"><img src="../images/gallery-5.svg" width="600" height="600" alt="Barberarstolpe" loading="lazy"></button>
-          <button class="gallery-item" type="button"><img src="../images/gallery-6.svg" width="600" height="600" alt="Barberarstol" loading="lazy"></button>
-        </div>
-      </div>
-    </section>
-
-    <dialog class="lightbox" aria-label="Bildvisare">
-      <button class="lightbox-close" type="button" aria-label="Stäng">&times;</button>
-      <button class="lightbox-nav prev" type="button" aria-label="Föregående bild">&#8249;</button>
-      <figure>
-        <img src="../images/gallery-1.svg" width="600" height="600" alt="">
-        <figcaption></figcaption>
-      </figure>
-      <button class="lightbox-nav next" type="button" aria-label="Nästa bild">&#8250;</button>
-    </dialog>
-
-    <section id="contact">
+    <section id="contact" class="contact section">
       <div class="container contact-grid">
-        <div class="contact-info">
-          <h2>Boka ditt besök</h2>
-          <p class="lead">Skicka en förfrågan så bekräftar vi tiden via e-post, oftast inom några timmar. Bråttom? Ring eller kom förbi.</p>
-          <dl class="info-list">
-            <div><dt>Adress</dt><dd>Götgatan 24<br>118 46 Stockholm<br><span class="small-note">2 min från T-Medborgarplatsen</span></dd></div>
-            <div><dt>Öppettider</dt><dd>Mån–fre 9:00–18:00<br>Lördag 10:00–16:00<br>Söndag stängt</dd></div>
-            <div><dt>Telefon</dt><dd><a href="tel:+46701740650">070-174 06 50</a></dd></div>
-            <div><dt>E-post</dt><dd><a href="mailto:hello@urbancuts.example">hello@urbancuts.example</a></dd></div>
-          </dl>
-          <a class="map-card" href="https://www.google.com/maps/search/?api=1&amp;query=G%C3%B6tgatan+24+Stockholm" target="_blank" rel="noopener">
-            <img src="../images/map.svg" width="640" height="300" alt="Enkel karta: Urban Cuts på Götgatan, nära Medborgarplatsen" loading="lazy">
-            <span class="map-link">Vägbeskrivning <span aria-hidden="true">&rarr;</span><span class="visually-hidden"> (öppnar Google Maps i en ny flik)</span></span>
-          </a>
+        <div class="contact-copy">
+          <p class="kicker">Boka besök</p>
+          <h2>Berätta vad du behöver.</h2>
+          <p>Skicka en förfrågan och välj önskad dag och tid. Formuläret är en demofunktion och skickar inte en verklig bokning.</p>
+          <address>
+            <div><span>Besök</span><strong>Götgatan 24<br>118 46 Stockholm</strong></div>
+            <div><span>Ring</span><strong><a href="tel:+46701740650">070-174 06 50</a></strong></div>
+            <div><span>E-post</span><strong><a href="mailto:hello@urbancuts.example">hello@urbancuts.example</a></strong></div>
+          </address>
         </div>
-
         <form id="contact-form" class="form-card" novalidate>
-          <h3 class="form-title">Bokningsförfrågan</h3>
-          <div class="field">
-            <label for="name">Namn</label>
-            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
-            <span class="error" id="name-error"></span>
-          </div>
-          <div class="field">
-            <label for="email">E-post</label>
-            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="email-error">
-            <span class="error" id="email-error"></span>
-          </div>
-          <div class="field">
-            <label for="service">Tjänst</label>
-            <select id="service" name="service" aria-describedby="service-error">
-              <option value="">Välj en tjänst</option>
-              <option>Klassisk klippning</option>
-              <option>Klippning + skägg</option>
-              <option>Skäggtrim</option>
-              <option>Rakning med varm handduk</option>
-              <option>Snaggning</option>
-              <option>Barnklippning</option>
-              <option>Konturer</option>
-            </select>
-            <span class="error" id="service-error"></span>
-          </div>
-          <div class="field">
-            <label for="message">Önskad dag och tid</label>
-            <textarea id="message" name="message" rows="2" placeholder="Till exempel: torsdag efter 16" aria-describedby="message-error"></textarea>
-            <span class="error" id="message-error"></span>
-          </div>
-          <div class="hp" aria-hidden="true">
-            <label for="website">Lämna fältet tomt</label>
-            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
-          </div>
-          <button type="submit" class="button full">Skicka förfrågan</button>
-          <p class="privacy">Vi använder bara dina uppgifter för att svara dig.</p>
+          <h3>Bokningsförfrågan</h3>
+          <div class="field"><label for="name">Namn</label><input id="name" name="name" type="text" autocomplete="name" required><span class="error" id="name-error"></span></div>
+          <div class="field"><label for="email">E-post</label><input id="email" name="email" type="email" autocomplete="email" required><span class="error" id="email-error"></span></div>
+          <div class="field"><label for="service">Tjänst</label><select id="service" name="service" required><option value="">Välj en tjänst</option><option>Klassisk klippning</option><option>Klippning &amp; skägg</option><option>Skäggtrim</option><option>Rakning med varm handduk</option></select><span class="error" id="service-error"></span></div>
+          <div class="field"><label for="message">Önskad dag och tid</label><textarea id="message" name="message" rows="3" placeholder="Till exempel: torsdag efter 16" required></textarea><span class="error" id="message-error"></span></div>
+          <div class="hp" aria-hidden="true"><label for="website">Lämna tomt</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="button primary full" type="submit">Skicka förfrågan</button>
           <p id="form-status" class="form-status" role="status"></p>
         </form>
       </div>
@@ -235,16 +209,14 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-bottom">
-      <p><b>Urban Cuts</b> · Götgatan 24, Stockholm · Mån–fre 9–18, lör 10–16 · <a href="tel:+46701740650">070-174 06 50</a></p>
-      <p>&copy; <span id="year">2026</span> Urban Cuts. Demosajt av <a href="https://avwdesign.github.io/sv/">AvW Design</a>. <a href="#top" class="back-to-top">Till toppen &uarr;</a></p>
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span class="brand-pole-cap"></span><span class="brand-pole-tube"></span><span class="brand-pole-cap"></span></span><span>Urban Cuts</span></a><p>Klassisk barberarkultur på Södermalm.</p></div>
+      <nav aria-label="Sidfotens navigering"><h2>Utforska</h2><a href="#services">Tjänster</a><a href="#about">Om oss</a><a href="#work">Arbeten</a><a href="#contact">Kontakt</a></nav>
+      <div><h2>Öppettider</h2><p>Mån–fre 09:00–18:00<br>Lördag 10:00–16:00<br>Söndag stängt</p></div>
+      <div><h2>Hitta hit</h2><p>Götgatan 24<br>Stockholm<br><a href="tel:+46701740650">070-174 06 50</a></p></div>
     </div>
+    <div class="container footer-bottom"><p>© <span id="year">2026</span> Urban Cuts · Konceptprojekt</p><p>Designad av <a href="https://avwdesign.github.io/sv/">AvW Design</a></p></div>
   </footer>
-
-  <div class="mobile-bar">
-    <a href="tel:+46701740650" class="button ghost">Ring</a>
-    <a href="#contact" class="button">Boka tid</a>
-  </div>
-
+  <div class="mobile-bar"><a href="tel:+46701740650">Ring</a><a href="#contact">Boka tid</a></div>
 </body>
 </html>
