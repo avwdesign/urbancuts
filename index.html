@@ -18,8 +18,8 @@
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#17130f">
   <link rel="preload" href="fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=11">
-  <script src="script.js?v=11" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <script src="script.js?v=12" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -55,7 +55,7 @@
     <div class="container nav">
       <a class="brand" href="#top" aria-label="Urban Cuts, back to top">
         <span class="brand-mark" aria-hidden="true"><span class="brand-pole-cap"></span><span class="brand-pole-tube"></span><span class="brand-pole-cap"></span></span>
-        <span>Urban Cuts</span>
+        <span class="brand-copy"><strong>Urban Cuts</strong><small>Barber · Södermalm</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
         <span></span><span></span>
@@ -79,10 +79,10 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="hero-kicker">
-            <p class="kicker">Barbershop · Södermalm</p>
             <span class="barber-pole-frame barber-pole-frame--mini" role="img" aria-label="Animated barber pole">
               <span class="barber-pole barber-pole--mini" aria-hidden="true"><span class="pole-ball"></span><span class="pole-cap"></span><span class="pole-tube"></span><span class="pole-cap"></span><span class="pole-ball bottom"></span></span>
             </span>
+            <p class="kicker">Barbershop · Södermalm</p>
           </div>
           <h1 id="hero-title">A considered cut.<br><em>Time taken properly.</em></h1>
           <p class="hero-lead">Classic and modern cuts, shaped for how you wear your hair—not how a trend looks on someone else.</p>
@@ -93,7 +93,6 @@
         </div>
         <figure class="hero-portrait">
           <picture>
-            <source media="(max-width: 600px)" srcset="images/barber-cutting-portrait.jpg">
             <img class="hero-photo" src="images/barber-cutting-wide.jpg" width="960" height="534" alt="A barber shaping a haircut with comb and clippers" fetchpriority="high">
           </picture>
           <figcaption class="photo-credit">Illustrative photo · <a href="https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></figcaption>
@@ -148,9 +147,10 @@
 
     <section id="about" class="about section">
       <div class="container about-grid">
-        <div class="about-image">
-          <img src="images/gallery-5.svg" width="600" height="600" alt="Illustration of a traditional barber pole" loading="lazy">
-        </div>
+        <figure class="about-image">
+          <img src="images/barber-cutting-portrait.jpg" width="700" height="1049" alt="Close-up of a barber combing and trimming hair from behind" loading="lazy">
+          <figcaption class="photo-credit">Illustrative photo · <a href="https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_young_man_in_barber_shop.jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></figcaption>
+        </figure>
         <div class="about-copy">
           <p class="kicker">The shop</p>
           <h2>Old-school craft, no rush.</h2>
@@ -172,7 +172,7 @@
             <p class="kicker">Selected examples</p>
             <h2>Clarity in every cut.</h2>
           </div>
-          <p>Illustrative concept images for this demo. No claim of real customer work is made.</p>
+          <p>Illustrative concepts for this demo, not work completed for Urban Cuts.</p>
         </header>
         <div class="work-grid">
           <article class="work-item"><img src="images/gallery-2.svg" width="600" height="600" alt="Illustrative straight-razor work" loading="lazy"><h3>Clean lines</h3><p>Beard shape and razor detail</p></article>

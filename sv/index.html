@@ -18,8 +18,8 @@
   <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#17130f">
   <link rel="preload" href="../fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css?v=11">
-  <script src="../script.js?v=11" defer></script>
+  <link rel="stylesheet" href="../style.css?v=12">
+  <script src="../script.js?v=12" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -55,7 +55,7 @@
     <div class="container nav">
       <a class="brand" href="#top" aria-label="Urban Cuts, till toppen">
         <span class="brand-mark" aria-hidden="true"><span class="brand-pole-cap"></span><span class="brand-pole-tube"></span><span class="brand-pole-cap"></span></span>
-        <span>Urban Cuts</span>
+        <span class="brand-copy"><strong>Urban Cuts</strong><small>Barber · Södermalm</small></span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Öppna menyn">
         <span></span><span></span>
@@ -79,10 +79,10 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="hero-kicker">
-            <p class="kicker">Barberarsalong · Södermalm</p>
             <span class="barber-pole-frame barber-pole-frame--mini" role="img" aria-label="Animerad barberarstolpe">
               <span class="barber-pole barber-pole--mini" aria-hidden="true"><span class="pole-ball"></span><span class="pole-cap"></span><span class="pole-tube"></span><span class="pole-cap"></span><span class="pole-ball bottom"></span></span>
             </span>
+            <p class="kicker">Barberarsalong · Södermalm</p>
           </div>
           <h1 id="hero-title">En genomtänkt klippning.<br><em>Taget på rätt sätt.</em></h1>
           <p class="hero-lead">Klassiska och moderna klippningar, anpassade efter hur du faktiskt bär håret—inte efter en trend på någon annan.</p>
@@ -93,7 +93,6 @@
         </div>
         <figure class="hero-portrait">
           <picture>
-            <source media="(max-width: 600px)" srcset="../images/barber-cutting-portrait.jpg">
             <img class="hero-photo" src="../images/barber-cutting-wide.jpg" width="960" height="534" alt="Barberare som formar en klippning med kam och maskin" fetchpriority="high">
           </picture>
           <figcaption class="photo-credit">Illustrationsfoto · <a href="https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_man_in_barber_shop.jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></figcaption>
@@ -148,9 +147,10 @@
 
     <section id="about" class="about section">
       <div class="container about-grid">
-        <div class="about-image">
-          <img src="../images/gallery-5.svg" width="600" height="600" alt="Illustration av en traditionell barberarstolpe" loading="lazy">
-        </div>
+        <figure class="about-image">
+          <img src="../images/barber-cutting-portrait.jpg" width="700" height="1049" alt="Närbild på barberarens kam och maskin under klippning, sedd bakifrån" loading="lazy">
+          <figcaption class="photo-credit">Illustrationsfoto · <a href="https://commons.wikimedia.org/wiki/File:Barber_cutting_hair_with_comb._Back_view_of_young_man_in_barber_shop.jpg" target="_blank" rel="noopener">Nenad Stojkovic</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></figcaption>
+        </figure>
         <div class="about-copy">
           <p class="kicker">Salongen</p>
           <h2>Gammaldags hantverk, utan stress.</h2>
@@ -172,7 +172,7 @@
             <p class="kicker">Utvalda exempel</p>
             <h2>Ren linje i varje klippning.</h2>
           </div>
-          <p>Illustrativa konceptbilder för denna demo. Vi gör inget påstående om verkliga kundarbeten.</p>
+          <p>Illustrativa konceptbilder för den här demon – inte arbeten utförda åt Urban Cuts.</p>
         </header>
         <div class="work-grid">
           <article class="work-item"><img src="../images/gallery-2.svg" width="600" height="600" alt="Illustrativt rakknivsarbete" loading="lazy"><h3>Rena linjer</h3><p>Skäggform och rakknivsdetalj</p></article>
