@@ -134,8 +134,8 @@ h3 { margin: 0 0 10px; }
 .pole-tube::before {
   content: ""; position: absolute; left: 0; right: 0; top: -114px; bottom: -114px;
   background: repeating-linear-gradient(45deg,
-    #a33c35 0 18px, #f3f0e8 18px 36px,
-    #3c667a 36px 54px, #f3f0e8 54px 72px);
+    #a33c35 0 5px, #f3f0e8 5px 10px,
+    #3c667a 10px 15px, #f3f0e8 15px 20px);
   animation: barber-roll 14s linear infinite;
 }
 .pole-tube::after {
